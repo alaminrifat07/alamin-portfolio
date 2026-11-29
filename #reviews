@@ -1,0 +1,229 @@
+<section class="review-section" id="reviews">
+    <div class="review-container">
+
+        <div class="review-heading">
+            <span class="review-label">CLIENT TESTIMONIALS</span>
+            <h2>What My Clients Say</h2>
+            <p>
+                Real experiences and honest feedback about
+                website development, digital marketing and our work together.
+            </p>
+        </div>
+
+        <div class="review-carousel">
+
+            <div class="review-track">
+
+                <!-- PAGE 1: REVIEWS 1-6 -->
+                <div class="review-page">
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=47" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">Working together was a great experience. The website design was clean, modern and easy to use.</p>
+                        <h3>Sarah Ahmed</h3>
+                        <span class="review-role">Business Owner</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=12" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">Excellent communication and attention to detail. The final website looked professional on every device.</p>
+                        <h3>Mark Owen</h3>
+                        <span class="review-role">Marketing Manager</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=44" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">The campaign strategy gave our brand a clearer direction. The entire process was smooth and organized.</p>
+                        <h3>Chris Harris</h3>
+                        <span class="review-role">Startup Founder</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=11" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">A thoughtful approach to design and functionality. The website structure was exactly what we needed.</p>
+                        <h3>Tom Harris</h3>
+                        <span class="review-role">Engineer</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=49" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">Creative ideas, clear updates and a polished design. It was easy to work together from start to finish.</p>
+                        <h3>Alex Cruz</h3>
+                        <span class="review-role">Digital Marketer</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=53" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">The website feels professional and is simple to navigate. The project was handled with care.</p>
+                        <h3>Jim Morrison</h3>
+                        <span class="review-role">Business Owner</span>
+                    </article>
+
+                </div>
+
+                <!-- PAGE 2: REVIEWS 7-12 -->
+                <div class="review-page">
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=45" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">The landing page looks polished and presents our services clearly. A great starting point for our brand.</p>
+                        <h3>Courtney Henry</h3>
+                        <span class="review-role">UI/UX Designer</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=32" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">The content and visual direction were consistent with our brand. The result feels professional.</p>
+                        <h3>Rishmika Lane</h3>
+                        <span class="review-role">Software Engineer</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=48" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">The marketing plan was organized and easy to understand. Communication was excellent throughout.</p>
+                        <h3>Letitia Shelton</h3>
+                        <span class="review-role">Content Creator</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=59" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">Our new online store has a clean layout and a more intuitive shopping experience.</p>
+                        <h3>Daniel Carter</h3>
+                        <span class="review-role">E-commerce Owner</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=25" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">The design was attractive, responsive and easy to navigate. Every section felt carefully planned.</p>
+                        <h3>Emily Wilson</h3>
+                        <span class="review-role">Project Manager</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=60" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">The advertising concepts were creative and well structured. I appreciated the clear explanations.</p>
+                        <h3>Ryan Cooper</h3>
+                        <span class="review-role">Startup Owner</span>
+                    </article>
+
+                </div>
+
+                <!-- PAGE 3: REVIEWS 13-18 -->
+                <div class="review-page">
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=5" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">The portfolio design communicates our work clearly and gives visitors a better overview.</p>
+                        <h3>Olivia Martin</h3>
+                        <span class="review-role">Creative Director</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=13" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">A smooth collaboration with a strong focus on responsive design and readable content.</p>
+                        <h3>Michael Scott</h3>
+                        <span class="review-role">Company Director</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=46" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">The website has a consistent look and feel. The finished layout is simple and elegant.</p>
+                        <h3>Jessica Lee</h3>
+                        <span class="review-role">Brand Consultant</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=14" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">A well-organized project with a professional design and a good understanding of our needs.</p>
+                        <h3>David Wilson</h3>
+                        <span class="review-role">Product Manager</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=33" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">The website and visual direction match our business goals. The experience was straightforward.</p>
+                        <h3>Sophia Martinez</h3>
+                        <span class="review-role">Online Store Owner</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-top">
+                            <img src="https://i.pravatar.cc/100?img=68" alt="Client profile">
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p class="review-text">The final design looks polished and modern. The process was collaborative and efficient.</p>
+                        <h3>James Thompson</h3>
+                        <span class="review-role">CEO & Founder</span>
+                    </article>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- CAROUSEL CONTROLS -->
+        <div class="review-controls">
+            <button class="review-arrow" id="reviewPrev" aria-label="Previous reviews">‹</button>
+
+            <div class="review-dots">
+                <button class="review-dot active" data-page="0" aria-label="Page 1"></button>
+                <button class="review-dot" data-page="1" aria-label="Page 2"></button>
+                <button class="review-dot" data-page="2" aria-label="Page 3"></button>
+            </div>
+
+            <button class="review-arrow" id="reviewNext" aria-label="Next reviews">›</button>
+        </div>
+
+    </div>
+</section>

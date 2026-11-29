@@ -1,0 +1,142 @@
+<section class="about-section" id="about">
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="about-heading">
+            <span class="section-tag">GET TO KNOW ME</span>
+            <h2>About Me</h2>
+            <p>
+                Combining technology and marketing to build
+                meaningful digital experiences.
+            </p>
+        </div>
+
+        <!-- About Main Content -->
+        <div class="about-main">
+
+            <!-- Left Side -->
+            <div class="about-left">
+                <div class="about-image">
+                    <!-- Add your own image here -->
+                    <img src="img/alamin5.png" alt="Al Amin Rifat">
+
+                    <div class="image-label">
+                        <span class="status-dot"></span>
+                        <span>Available for Opportunities</span>
+                    </div>
+                </div>
+
+                <div class="about-caption">
+                    <p>Technology. Strategy. Growth.</p>
+                </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="about-right">
+
+                <span class="intro-label">HELLO, I'M</span>
+
+                <h3>Al Amin Rifat</h3>
+
+                <h4>
+                    Full Stack Web Developer
+                    <span>&</span>
+                    Digital Marketing Specialist
+                </h4>
+
+                <p class="about-description">
+                    I am passionate about building modern web
+                    experiences and helping businesses strengthen
+                    their digital presence through smart marketing
+                    strategies.
+                </p>
+
+                <p class="about-description">
+                    My approach combines development, creativity,
+                    and data-driven thinking to create digital
+                    solutions that serve real business goals.
+                    From responsive websites to search visibility
+                    and marketing campaigns, I focus on delivering
+                    meaningful value.
+                </p>
+
+                <!-- Service Cards -->
+                <div class="about-services">
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <span>&lt;/&gt;</span>
+                        </div>
+
+                        <h5>Web Development</h5>
+
+                        <p>
+                            Building responsive, user-friendly
+                            websites and digital experiences.
+                        </p>
+
+                        <a href="#projects">Explore Projects ↗</a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <span>↗</span>
+                        </div>
+
+                        <h5>Digital Marketing</h5>
+
+                        <p>
+                            Supporting business growth through
+                            SEO, advertising, and digital strategy.
+                        </p>
+
+                        <a href="#contact">Explore Services ↗</a>
+                    </div>
+
+                </div>
+
+                <!-- Buttons -->
+                <div class="about-buttons d-flex">
+                    <a href="#projects" class="about-btn primary-btn">
+                        View My Work <span>↗</span>
+                    </a>
+
+                    <a href="#contact" class="about-btn secondary-btn">
+                        Let's Connect
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Bottom Highlights -->
+        <div class="about-highlights">
+
+            <div class="highlight-item">
+                <span class="highlight-number">01</span>
+                <div>
+                    <h5>Problem Solver</h5>
+                    <p>Focused on practical digital solutions.</p>
+                </div>
+            </div>
+
+            <div class="highlight-item">
+                <span class="highlight-number">02</span>
+                <div>
+                    <h5>Growth Mindset</h5>
+                    <p>Always learning, testing, and improving.</p>
+                </div>
+            </div>
+
+            <div class="highlight-item">
+                <span class="highlight-number">03</span>
+                <div>
+                    <h5>Business Focused</h5>
+                    <p>Connecting technology with business goals.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>

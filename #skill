@@ -1,0 +1,213 @@
+<section class="skills-section" id="skills">
+    <div class="container">
+
+        <div class="skills-heading">
+            <span class="eyebrow">MY SKILLS</span>
+            <h2>Skills &Expertise</h2>
+            <p>
+                I combine creativity, strategy and technology to deliver results.
+                Here are the key skills I use to help businesses grow and build
+                modern digital solutions.
+            </p>
+        </div>
+
+        <div class="skills-tabs">
+
+            <input type="radio" name="skill-tab" id="marketing" checked>
+            <input type="radio" name="skill-tab" id="webdev">
+            <input type="radio" name="skill-tab" id="ai">
+
+            <div class="tab-menu">
+                <label for="marketing"><span>♧</span> Marketing</label>
+                <label for="webdev"><span>&lt;/&gt;</span> Web Development</label>
+                <label for="ai"><span>✳</span> AI & Emerging Tech</label>
+            </div>
+
+            <!-- MARKETING -->
+            <div class="tab-content marketing-content">
+
+                <article class="skill-card">
+                    <div class="skill-icon">∞</div>
+                    <h3>Meta Ads</h3>
+                    <p>Create targeted Facebook and Instagram ad campaigns to reach the right audience and boost sales.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">▲</div>
+                    <h3>Google Ads</h3>
+                    <p>Run effective advertising campaigns with relevant keywords, targeting and optimization.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">⌕</div>
+                    <h3>SEO</h3>
+                    <p>Improve search rankings, increase organic traffic and grow online visibility.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">◎</div>
+                    <h3>Social Media Marketing</h3>
+                    <p>Build brand awareness, engage audiences and develop a loyal community.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card ">
+                    <div class="skill-icon">♟</div>
+                    <h3>Lead Generation</h3>
+                    <p>Attract potential customers through targeted campaigns and conversion strategies.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">✎</div>
+                    <h3>Content Marketing</h3>
+                    <p>Create useful content that builds trust, increases engagement and drives results.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">✉</div>
+                    <h3>Email Marketing</h3>
+                    <p>Nurture leads and strengthen customer relationships with strategic email campaigns.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card ">
+                    <div class="skill-icon">▥</div>
+                    <h3>Marketing Analytics</h3>
+                    <p>Measure campaign performance and use data to make better marketing decisions.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+            </div>
+
+            <!-- WEB DEVELOPMENT -->
+            <div class="tab-content web-content">
+
+                <article class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <p class="web-description">HTML5 · CSS3 · JavaScript · Responsive Design · Bootstrap · Tailwind CSS</p>
+                    <p>Build clean, accessible and well-structured web pages.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-react"></i>
+                    </div>
+                    <h3>React Development</h3>
+                    <p class="web-description">React.js · React Hooks · React Router · Context API · TypeScript · State</p>
+                    <p>Create modern layouts, responsive designs and smooth animations.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-server"></i>
+                    </div>
+                    <h3>Backend Development</h3>
+                    <p class="web-description">Node.js · Express.js · REST API · Middleware · Error Handling</p>
+                    <p>Add interactive features and dynamic functionality to websites.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card ">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h3>Database Management</h3>
+                    <p class="web-description">MongoDB · Mongoose · PostgreSQL · MySQL · Database Design</p>
+                    <p>Build layouts that work smoothly across mobile, tablet and desktop.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+                <article class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3>Authentication & Security</h3>
+                    <p class="web-description">JWT · OAuth · Authentication · Authorization · Password Hashing · Input Validation</p>
+                    <p>Build clean, accessible and well-structured web pages.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-code-branch"></i>
+                    </div>
+                    <h3>Developer Tools</h3>
+                    <p class="web-description">Git · GitHub · VS Code · npm · Postman · Chrome DevTools</p>
+                    <p>Create modern layouts, responsive designs and smooth animations.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                    </div>
+                    <h3>Deployment & DevOps</h3>
+                    <p class="web-description">Vercel · Netlify · Render · Cloud Deployment · Environment Variables · CI/CD Basics</p>
+                    <p>Add interactive features and dynamic functionality to websites.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card ">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3>AI & Modern Web Technologies</h3>
+                    <p class="web-description">AI Coding Tools · LLM API Integration · Third-Party APIs · Automation · Performance Optimization</p>
+                    <p>Build layouts that work smoothly across mobile, tablet and desktop.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+
+            </div>
+
+            <!-- AI & EMERGING TECH -->
+            <div class="tab-content ai-content">
+
+                <article class="skill-card">
+                    <div class="skill-icon">✳</div>
+                    <h3>Generative AI</h3>
+                    <p>Use generative AI tools to support research, content and creative workflows.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">✧</div>
+                    <h3>Prompt Engineering</h3>
+                    <p>Design clear prompts to get more useful results from AI systems.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card ">
+                    <div class="skill-icon">⚙</div>
+                    <h3>AI Automation</h3>
+                    <p>Explore automated workflows to reduce repetitive tasks and save time.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">⌘</div>
+                    <h3>AI API Integration</h3>
+                    <p>Connect AI services to web applications through APIs and integrations.</p>
+                    <a href="#" class="read-more">Read More <span>→</span></a>
+                </article>
+
+            </div>
+
+            <div class="skills-footer">
+                <span></span>
+                STRATEGY + CREATIVITY + RESULTS
+                <span></span>
+            </div>
+
+        </div>
+    </div>
+</section>

@@ -1,0 +1,70 @@
+<section class="project-section" id="projects">
+    <div class="project-container">
+
+        <div class="project-heading">
+            <span>MY WORK &amp; EXPERTISE</span>
+            <h2>Explore My Projects</h2>
+            <p>
+                A collection of modern web solutions built with
+                creativity, clean code, and real-world functionality.
+            </p>
+        </div>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <div class="project-icon">🛍</div>
+                <h3>E-commerce</h3>
+                <p>
+                    Online stores with product listings,
+                    cart and checkout experiences.
+                </p>
+                <a href="ecommerce.html" class="project-link">
+                    View Projects <span>↗</span>
+                </a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">▦</div>
+                <h3>Landing Pages</h3>
+                <p>
+                    Responsive pages designed to turn
+                    visitors into customers.
+                </p>
+                <a href="landing-pages.html" class="project-link">
+                    View Projects <span>↗</span>
+                </a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">▣</div>
+                <h3>Business Websites</h3>
+                <p>
+                    Professional websites for businesses,
+                    services and brands.
+                </p>
+                <a href="business-websites.html" class="project-link">
+                    View Projects <span>↗</span>
+                </a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">⊞</div>
+                <h3>Web Applications</h3>
+                <p>
+                    Interactive applications with useful
+                    features and dynamic data.
+                </p>
+                <a href="web-applications.html" class="project-link">
+                    View Projects <span>↗</span>
+                </a>
+            </div>
+
+        </div>
+
+        <div class="project-footer">
+            Design. Develop. Deliver.
+        </div>
+
+    </div>
+</section>
